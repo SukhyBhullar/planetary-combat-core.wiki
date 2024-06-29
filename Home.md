@@ -10,4 +10,7 @@ Planetary combat engine is a test project for creating a low latency high throug
 
 ## Game Principles
 
-* 
+* Fix Seeded runs
+* Each Enemies will have the same behaviour every time they are encountered
+* Basic combat rules
+* Fast combat cycle
