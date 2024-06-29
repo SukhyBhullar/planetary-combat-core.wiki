@@ -33,7 +33,7 @@ flowchart TD
 Select card to play
 
 
-##Data map
+## Data map
 
 ```mermaid
 mindmap
