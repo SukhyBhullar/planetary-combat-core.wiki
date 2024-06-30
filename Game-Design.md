@@ -32,8 +32,57 @@ flowchart TD
 
 ## Combat state
 
-Select card to play
+* Enemy presented
+* Select actions
+** Select offensive
+** Select defensive
+* Reveal both 
+* Offensive and defensive actions executed
+** Player defensive is played against opponent offensive
+** Opponent defensive is played against player offensive
+** Damage calculated
+* If either side destroyed end combat
+* If not action is removed
+* If all actions played:
+** Player given opportunity to run or use item or continue fight
+** All actions refresh
+* Next turn
 
+The AI will always play the same order of actions based on the seed i.e. if you encounter a "Pirate sloop" twice it will do the same actions each round in each encounter
+
+If the player wins, the closer the opponents HP is to zero the better their loot
+
+### Offensive/Defensive stats
+
+| Offensive | Opposing Defensive |
+| ------- | ----- |
+| Energy  | Absorb  |
+| Kinetic | Deflect |
+| Missile | Evade   |
+
+Base -  Inate level of ship, typically small amount
+Boost - action/item given
+
+### Example
+
+Player ship starts with 10 hp and no base stats
+"Pirate sloop" starts with 3 hp and no base stats
+Player uses ->
+
+Rail cannon -> Apply 4 Kinetic
+Evasive manuevers -> Apply 2 Evade
+
+Pirate uses -> 
+Rack Salvo -> Apply 3 Missile
+Forward Shields -> Apply 2 Absorb
+
+Player damage is -> 3 Missile - 2 Evade = 1 Damage
+Pirate damage is -> 4 Kinetic - 0 Deflect = 4 Damage
+
+Player is left with 9hp
+Pirate is left with -1hp
+
+Pirate is destroyed
 
 ## Data map
 
