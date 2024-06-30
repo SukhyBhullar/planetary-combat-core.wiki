@@ -90,11 +90,32 @@ Pirate is destroyed
 mindmap
     root((Structure))
         Game
-            Id
             Character Name
             Seed
         Ship
+            Actions
             Items
-            Hitpoints
+            Current Hitpoints
+            Stats
+                Max Hitpoints
+                Absorb
+                Evade
+                Deflect
+        Enemies
+            Name
+            Actions
+            Stats
+                Max Hitpoints
+                Absorb
+                Evade
+                Deflect
+        Combat Actions
+            Offensive/Defensive
+            Effect
+        Combat Instance
+            Player
+                Actions Played
+                        
+
 
 ```
