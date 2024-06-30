@@ -17,14 +17,14 @@ flowchart TD
     B2 --> A
     B --> C[Select Actions]
     C -->|Begin mission| D(Next Stage)
-    D --> E{"Which Stage Type"}
+    D --> D1[Use Items]
+    D1 --> E{"Which Stage Type"}
     E -->|Combat| F[Execute Combat]
     F --> F2{"Result"}
     F2 -->|Lose| Z2(((Dead)))
     F2 -->|Win| G
     E -->|Loot| G[Select Loot]
-    G -->A
-
+    G -->E
 
 ```
 
