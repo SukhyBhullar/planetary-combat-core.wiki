@@ -24,7 +24,7 @@ flowchart TD
     F2 -->|Lose| Z2(((Dead)))
     F2 -->|Win| G
     E -->|Loot| G[Select Loot]
-    G -->E
+    G -->D
 
 ```
 
