@@ -19,11 +19,13 @@ flowchart TD
     C -->|Begin mission| D(Next Stage)
     D --> D1[Use Items]
     D1 --> E{"Which Stage Type"}
+    E -->|Event| H[Run Event]
     E -->|Combat| F[Execute Combat]
     F --> F2{"Result"}
     F2 -->|Lose| Z2(((Dead)))
     F2 -->|Win| G
     E -->|Loot| G[Select Loot]
+    H -->D
     G -->D
 
 ```
