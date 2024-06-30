@@ -115,7 +115,16 @@ mindmap
         Combat Instance
             Player
                 Actions Played
-                        
+            Opponent
+                Enemy Info
+                    Name
+                    Actions
+                    Stats
+                        Max Hitpoints
+                        Absorb
+                        Evade
+                        Deflect
+            
 
 
 ```
