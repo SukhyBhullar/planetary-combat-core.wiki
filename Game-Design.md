@@ -54,11 +54,13 @@ If the player wins, the closer the opponents HP is to zero the better their loot
 
 ### Offensive/Defensive stats
 
-| Offensive | Opposing Defensive |
-| ------- | ----- |
-| Energy  | Absorb  |
-| Kinetic | Deflect |
-| Missile | Evade   |
+Defensive points negate offensive points. If the type is opposing it the defensive point count for double. If the type is changed. All numbers are floor functioned so 1.99 damage is dropped to 1 damage
+
+| Offensive | Absorb | Deflect | Evade |
+| ------- | ----- | ------- | ----- |
+| Energy  | 2x | 1x | 1/2x |
+| Kinetic | 1x  | 2x | 1/2x |
+| Missile | 1/2x | 1x | 2x |
 
 Base -  Inate level of ship, typically small amount
 Boost - action/item given
@@ -73,11 +75,11 @@ Rail cannon -> Apply 4 Kinetic
 Evasive manuevers -> Apply 2 Evade
 
 Pirate uses -> 
-Rack Salvo -> Apply 3 Missile
-Forward Shields -> Apply 2 Absorb
+Rack Salvo -> Apply 5 Missile
+Forward Shields -> Apply 3 Evade
 
-Player damage is -> 3 Missile - 2 Evade = 1 Damage
-Pirate damage is -> 4 Kinetic - 0 Deflect = 4 Damage
+Player damage is -> 5 Missile - 2 x 2 Evade = 1 Damage
+Pirate damage is -> 4 Kinetic - 3 x 1/2 Evade = 3 Damage
 
 Player is left with 9hp
 Pirate is left with -1hp
