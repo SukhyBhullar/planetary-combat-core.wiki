@@ -30,6 +30,12 @@ flowchart TD
 
 ```
 
+## Mission state
+
+* Missions will be multiple stages generated based on categories
+* Each category will define the possible outcomes of the stage
+** i.e. a blue stage may have 10% chance combat with "Pirate Level 2", 20% chance combat with "Pirate Level 1", "40% Level 1 Loot", "30% Random Event Level 1"
+
 ## Combat state
 
 * Enemy presented
